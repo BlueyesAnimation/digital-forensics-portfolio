@@ -1,49 +1,90 @@
-# digital-forensics-portfolio
+# Digital Forensics Portfolio
 
-Digital Forensics Portfolio
 I am Carlos Gaspar Esteves Veloso. This portfolio presents 19 self-directed digital forensics laboratory investigations across Windows, NTFS and Android.
 
 The index summarises each investigation in English. The full laboratory reports are written in Portuguese.
-Contents
-- Windows and NTFS
-- Android
-Windows and NTFS
-Investigating NTFS MACB timestamps and indicators of timestomping
+
+## Contents
+
+- [Windows and NTFS](#windows-and-ntfs)
+- [Android](#android)
+
+## Windows and NTFS
+
+### Investigating NTFS MACB timestamps and indicators of timestomping
+
 Compared ordinary file operations with a controlled timestamp change. Reconciled local and UTC times and assessed discrepancies between the two NTFS timestamp sets.
-Reconstructing a file lifecycle with the NTFS USN Journal
+
+### Reconstructing a file lifecycle with the NTFS USN Journal
+
 Reconstructed the creation, rename, modification and deletion of a test file from NTFS change records. Correlated the entry and sequence references to follow the same object across its change of name.
-Analysing Windows authentication events with Log Parser
+
+### Analysing Windows authentication events with Log Parser
+
 Queried Windows Security EVTX records to filter successful logons, group events by account and interpret logon type and loopback addresses. Distinguished event counts from distinct sessions.
-Correlating LNK files and Jump Lists after file deletion
+
+### Correlating LNK files and Jump Lists after file deletion
+
 Matched a surviving shortcut to a Notepad Jump List entry using the target path, volume serial number and NTFS reference. Compared timestamp representations across two parsers and documented an unresolved difference.
-Investigating Windows persistence artefacts and process creation
+
+### Investigating Windows persistence artefacts and process creation
+
 Examined Windows autostart entries with Autoruns and correlated Registry artefacts with observed process creation in a controlled laboratory. Assessed the evidence needed to determine whether an entry warrants further investigation.
-Reconstructing deletion metadata from the Windows Recycle Bin
+
+### Reconstructing deletion metadata from the Windows Recycle Bin
+
 Interpreted a Recycle Bin metadata record to identify a CSV file’s former path, size and recorded deletion time. Correlated the per-user folder with a Windows account SID while preserving the limits of attribution.
-Reconstructing historical folder references with Windows ShellBags
+
+### Reconstructing historical folder references with Windows ShellBags
+
 Parsed live Registry ShellBags to examine references to an unavailable drive, directories within a ZIP archive and folders absent from their recorded paths. Compared historical artefacts with the current filesystem state.
-Finding residual directory entries in NTFS $I30 index slack
+
+### Finding residual directory entries in NTFS $I30 index slack
+
 Exported and parsed an NTFS directory index and compared active entries with two residual records in index slack. Identified metadata consistent with the earlier presence of a deleted test file.
-Interpreting Windows SRUM application resource telemetry
+
+### Interpreting Windows SRUM application resource telemetry
+
 Extracted the SRUM database and its associated Registry hive, parsed seven CSV outputs and interpreted background resource use for a Windows process. Assessed the scope of aggregated SRUM telemetry during forensic triage.
-Android
-Investigating file deletion and residual data on Android ext4
+
+## Android
+
+### Investigating file deletion and residual data on Android ext4
+
 Compared two emulator states to trace changes to a directory entry, inode and allocation bitmap. Verified that the bytes of one freed block remained identical.
-Analysing SQLite WAL and checkpoint behaviour on Android
+
+### Analysing SQLite WAL and checkpoint behaviour on Android
+
 Compared the isolated database with the database and its sidecar files. Traced the change from one visible record to three after a controlled checkpoint.
-Examining a deleted SQLite record in a historical WAL page
+
+### Examining a deleted SQLite record in a historical WAL page
+
 Located a deleted test record in a historical page and validated its fields in a reconstructed working copy. Rechecked the hashes of the acquired artefacts.
-Assessing an Android laboratory app with OWASP references
+
+### Assessing an Android laboratory app with OWASP references
+
 Reviewed the debug APK, manifest, signing, storage and component configuration. Recorded the scope and limits of the checks against OWASP mobile security guidance.
-Correlating SQLite WAL artefacts and assessing tool effects
+
+### Correlating SQLite WAL artefacts and assessing tool effects
+
 Cross-checked WAL structure, historical records and filesystem timestamps. Documented changes caused by opening a disposable copy and their implications for forensic interpretation.
-Correlating Android Logcat, package metadata and UsageStats
+
+### Correlating Android Logcat, package metadata and UsageStats
+
 Reconstructed controlled activity transitions and compared installation metadata, an acquired APK and usage events. Documented the time and process-attribution limits.
-Tracing Android SharedPreferences in private app storage
+
+### Tracing Android SharedPreferences in private app storage
+
 Compared a test preference across installation, launch and controlled interaction. Verified the resulting XML changes against Logcat, binary comparisons and hashes.
-Reconstructing Android notification activity
+
+### Reconstructing Android notification activity
+
 Correlated a notification’s publication, alert, visibility and cancellation using a common event key. Compared the event log with the active notification list.
-Correlating Android network traffic and Chrome artefacts
+
+### Correlating Android network traffic and Chrome artefacts
+
 Compared DNS and TLS evidence with browser history and per-app network accounting. Assessed what the encrypted traffic and aggregate counters could support.
-Integrating Android UsageStats, browser and network evidence
+
+### Integrating Android UsageStats, browser and network evidence
+
 Decoded UsageStats protobuf records and identified 22 selected events without individual timestamps. Used the browser and network sources to contextualise the activity timeline.
