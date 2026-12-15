@@ -39,7 +39,7 @@ Interpreted a Recycle Bin metadata record to identify a CSV file’s former path
 
 Parsed live Registry ShellBags to examine references to an unavailable drive, directories within a ZIP archive and folders absent from their recorded paths. Compared historical artefacts with the current filesystem state.
 
-### Finding residual directory entries in NTFS $I30 index slack
+### [Finding residual directory entries in NTFS $I30 index slack](./windows/ntfs-i30-index/README.md)
 
 Exported and parsed an NTFS directory index and compared active entries with two residual records in index slack. Identified metadata consistent with the earlier presence of a deleted test file.
 
