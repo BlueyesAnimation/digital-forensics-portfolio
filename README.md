@@ -69,7 +69,7 @@ Reviewed the debug APK, manifest, signing, storage and component configuration. 
 
 Cross-checked WAL structure, historical records and filesystem timestamps. Documented changes caused by opening a disposable copy and their implications for forensic interpretation.
 
-### Correlating Android Logcat, package metadata and UsageStats
+### [Correlating Android Logcat, package metadata and UsageStats](./android/system-artefacts/)
 
 Reconstructed controlled activity transitions and compared installation metadata, an acquired APK and usage events. Documented the time and process-attribution limits.
 
