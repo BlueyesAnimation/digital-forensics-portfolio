@@ -37,4 +37,4 @@ NTFS artefact interpretation	Compared creation and modification dates across $SI
 Timeline interpretation	Reconciled local and UTC representations before comparing the recorded times.
 Evidence assessment	Explained a plausible benign timestamp pattern and recorded an unresolved last-access result.
 
-[Download the full laboratory report (.docx, Portuguese)](./Análise de MACB Timestamps e deteção de manipulação temporal.docx?raw=true)
+[Download the full laboratory report (.docx, Portuguese)](./NTFS_MACB_Timestamps.docx?raw=true)
