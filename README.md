@@ -85,6 +85,6 @@ Correlated a notification’s publication, alert, visibility and cancellation us
 
 Compared DNS and TLS evidence with browser history and per-app network accounting. Assessed what the encrypted traffic and aggregate counters could support.
 
-### Integrating Android UsageStats, browser and network evidence
+### [Integrating Android UsageStats, browser and network evidence](./android/integrated-usagestats/README.md)
 
 Decoded UsageStats protobuf records and identified 22 selected events without individual timestamps. Used the browser and network sources to contextualise the activity timeline.
