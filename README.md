@@ -53,7 +53,7 @@ Extracted the SRUM database and its associated Registry hive, parsed seven CSV o
 
 Compared two emulator states to trace changes to a directory entry, inode and allocation bitmap. Verified that the bytes of one freed block remained identical.
 
-### Analysing SQLite WAL and checkpoint behaviour on Android
+### [Analysing SQLite WAL and checkpoint behaviour on Android](./android/sqlite-wal-checkpoint/README.md)
 
 Compared the isolated database with the database and its sidecar files. Traced the change from one visible record to three after a controlled checkpoint.
 
