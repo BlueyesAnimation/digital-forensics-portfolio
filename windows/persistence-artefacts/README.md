@@ -6,4 +6,4 @@ observed process creation. I documented which evidence linked the
 configuration to the observed behaviour and what further evidence would
 be needed to assess whether a similar entry was malicious.
 
-[Microsoft Learn — Guidelines for Services](https://learn.microsoft.com/en-us/windows/win32/rstmgr/guidelines-for-services)
+[Download the full laboratory report (.docx, Portuguese)](./Windows_Persistence_Artefacts.docx?raw=true)
