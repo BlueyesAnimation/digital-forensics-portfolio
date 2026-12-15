@@ -23,7 +23,7 @@ Reconstructed the creation, rename, modification and deletion of a test file fro
 
 Queried Windows Security EVTX records to filter successful logons, group events by account and interpret logon type and loopback addresses. Distinguished event counts from distinct sessions.
 
-### Correlating LNK files and Jump Lists after file deletion
+### [Correlating LNK files and Jump Lists after file deletion](./windows/lnk-jump-lists/README.md)
 
 Matched a surviving shortcut to a Notepad Jump List entry using the target path, volume serial number and NTFS reference. Compared timestamp representations across two parsers and documented an unresolved difference.
 
