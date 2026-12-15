@@ -43,7 +43,7 @@ Parsed live Registry ShellBags to examine references to an unavailable drive, di
 
 Exported and parsed an NTFS directory index and compared active entries with two residual records in index slack. Identified metadata consistent with the earlier presence of a deleted test file.
 
-### Interpreting Windows SRUM application resource telemetry
+### [Interpreting Windows SRUM application resource telemetry](./windows/srum/README.md)
 
 Extracted the SRUM database and its associated Registry hive, parsed seven CSV outputs and interpreted background resource use for a Windows process. Assessed the scope of aggregated SRUM telemetry during forensic triage.
 
