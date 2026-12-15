@@ -27,7 +27,7 @@ Queried Windows Security EVTX records to filter successful logons, group events 
 
 Matched a surviving shortcut to a Notepad Jump List entry using the target path, volume serial number and NTFS reference. Compared timestamp representations across two parsers and documented an unresolved difference.
 
-### Investigating Windows persistence artefacts and process creation
+### [Investigating Windows persistence artefacts and process creation](./windows/persistence-artefacts/README.md)
 
 Examined Windows autostart entries with Autoruns and correlated Registry artefacts with observed process creation in a controlled laboratory. Assessed the evidence needed to determine whether an entry warrants further investigation.
 
