@@ -31,7 +31,7 @@ Matched a surviving shortcut to a Notepad Jump List entry using the target path,
 
 Examined Windows autostart entries with Autoruns and correlated Registry artefacts with observed process creation in a controlled laboratory. Assessed the evidence needed to determine whether an entry warrants further investigation.
 
-### Reconstructing deletion metadata from the Windows Recycle Bin
+### [Reconstructing deletion metadata from the Windows Recycle Bin](./windows/recycle-bin/README.md)
 
 Interpreted a Recycle Bin metadata record to identify a CSV file’s former path, size and recorded deletion time. Correlated the per-user folder with a Windows account SID while preserving the limits of attribution.
 
