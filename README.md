@@ -73,7 +73,7 @@ Cross-checked WAL structure, historical records and filesystem timestamps. Docum
 
 Reconstructed controlled activity transitions and compared installation metadata, an acquired APK and usage events. Documented the time and process-attribution limits.
 
-### [Tracing Android SharedPreferences in private app storage](./android/shared-preferences/)
+### [Tracing Android SharedPreferences in private app storage](./android/shared-preferences/README.md)
 
 Compared a test preference across installation, launch and controlled interaction. Verified the resulting XML changes against Logcat, binary comparisons and hashes.
 
