@@ -15,7 +15,7 @@ The index summarises each investigation in English. The full laboratory reports 
 
 Compared ordinary file operations with a controlled timestamp change. Reconciled local and UTC times and assessed discrepancies between the two NTFS timestamp sets.
 
-### Reconstructing a file lifecycle with the NTFS USN Journal
+### [Reconstructing a file lifecycle with the NTFS USN Journal](./windows/usn-journal/README.md)
 
 Reconstructed the creation, rename, modification and deletion of a test file from NTFS change records. Correlated the entry and sequence references to follow the same object across its change of name.
 
