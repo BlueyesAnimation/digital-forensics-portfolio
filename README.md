@@ -49,7 +49,7 @@ Extracted the SRUM database and its associated Registry hive, parsed seven CSV o
 
 ## Android
 
-### Investigating file deletion and residual data on Android ext4
+### [Investigating file deletion and residual data on Android ext4](./android/ext4-file-deletion/README.md)
 
 Compared two emulator states to trace changes to a directory entry, inode and allocation bitmap. Verified that the bytes of one freed block remained identical.
 
