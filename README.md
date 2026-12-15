@@ -35,7 +35,7 @@ Examined Windows autostart entries with Autoruns and correlated Registry artefac
 
 Interpreted a Recycle Bin metadata record to identify a CSV file’s former path, size and recorded deletion time. Correlated the per-user folder with a Windows account SID while preserving the limits of attribution.
 
-### Reconstructing historical folder references with Windows ShellBags
+### [Reconstructing historical folder references with Windows ShellBags](./windows/shellbags/README.md)
 
 Parsed live Registry ShellBags to examine references to an unavailable drive, directories within a ZIP archive and folders absent from their recorded paths. Compared historical artefacts with the current filesystem state.
 
