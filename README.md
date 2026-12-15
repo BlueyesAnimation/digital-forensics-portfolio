@@ -77,7 +77,7 @@ Reconstructed controlled activity transitions and compared installation metadata
 
 Compared a test preference across installation, launch and controlled interaction. Verified the resulting XML changes against Logcat, binary comparisons and hashes.
 
-### Reconstructing Android notification activity
+### [Reconstructing Android notification activity](./android/notification-activity/README.md)
 
 Correlated a notification’s publication, alert, visibility and cancellation using a common event key. Compared the event log with the active notification list.
 
