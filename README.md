@@ -61,7 +61,7 @@ Compared the isolated database with the database and its sidecar files. Traced t
 
 Located a deleted test record in a historical page and validated its fields in a reconstructed working copy. Rechecked the hashes of the acquired artefacts.
 
-### Assessing an Android laboratory app with OWASP references
+### [Assessing an Android laboratory app with OWASP references](./android/owasp-app-assessment/README.md)
 
 Reviewed the debug APK, manifest, signing, storage and component configuration. Recorded the scope and limits of the checks against OWASP mobile security guidance.
 
