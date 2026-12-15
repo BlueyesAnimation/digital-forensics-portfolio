@@ -65,7 +65,7 @@ Located a deleted test record in a historical page and validated its fields in a
 
 Reviewed the debug APK, manifest, signing, storage and component configuration. Recorded the scope and limits of the checks against OWASP mobile security guidance.
 
-### Correlating SQLite WAL artefacts and assessing tool effects
+### [Correlating SQLite WAL artefacts and assessing tool effects](./android/sqlite-wal-timeline/README.md)
 
 Cross-checked WAL structure, historical records and filesystem timestamps. Documented changes caused by opening a disposable copy and their implications for forensic interpretation.
 
