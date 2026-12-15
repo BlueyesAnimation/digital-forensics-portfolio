@@ -81,7 +81,7 @@ Compared a test preference across installation, launch and controlled interactio
 
 Correlated a notification’s publication, alert, visibility and cancellation using a common event key. Compared the event log with the active notification list.
 
-### Correlating Android network traffic and Chrome artefacts
+### [Correlating Android network traffic and Chrome artefacts](./android/network-traffic/README.md)
 
 Compared DNS and TLS evidence with browser history and per-app network accounting. Assessed what the encrypted traffic and aggregate counters could support.
 
