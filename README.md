@@ -11,7 +11,7 @@ The index summarises each investigation in English. The full laboratory reports 
 
 ## Windows and NTFS
 
-### Investigating NTFS MACB timestamps and indicators of timestomping
+### [Investigating NTFS MACB timestamps and indicators of timestomping](./windows/macb-timestamps/README.md)
 
 Compared ordinary file operations with a controlled timestamp change. Reconciled local and UTC times and assessed discrepancies between the two NTFS timestamp sets.
 
