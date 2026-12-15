@@ -57,7 +57,7 @@ Compared two emulator states to trace changes to a directory entry, inode and al
 
 Compared the isolated database with the database and its sidecar files. Traced the change from one visible record to three after a controlled checkpoint.
 
-### Examining a deleted SQLite record in a historical WAL page
+### [Examining a deleted SQLite record in a historical WAL page](./android/sqlite-deleted-record/README.md)
 
 Located a deleted test record in a historical page and validated its fields in a reconstructed working copy. Rechecked the hashes of the acquired artefacts.
 
