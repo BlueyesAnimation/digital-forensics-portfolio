@@ -19,7 +19,7 @@ Compared ordinary file operations with a controlled timestamp change. Reconciled
 
 Reconstructed the creation, rename, modification and deletion of a test file from NTFS change records. Correlated the entry and sequence references to follow the same object across its change of name.
 
-### Analysing Windows authentication events with Log Parser
+### [Analysing Windows authentication events with Log Parser](./windows/event-log-forensics/README.md)
 
 Queried Windows Security EVTX records to filter successful logons, group events by account and interpret logon type and loopback addresses. Distinguished event counts from distinct sessions.
 
