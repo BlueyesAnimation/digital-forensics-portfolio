@@ -6,4 +6,4 @@ a controlled checkpoint, the main file alone showed one record and the
 full set showed three. After the checkpoint, all three records were
 visible in the main file alone.
 
-[Download the full laboratory report (.docx, Portuguese)](./Relatorio_Modulo_2_DFIR_SQLite_WAL_Checkpoint%281%29.docx?raw=true)
+[Download the full laboratory report (.docx, Portuguese)](./Relatorio_Modulo_2_DFIR_SQLite_WAL_Checkpoint.docx?raw=true)
